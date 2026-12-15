@@ -7,6 +7,3 @@ has_children: true
 ---
 
 # Lec05
-
-- [Detailed Notes](Detailed%20Notes.md)
-- [Quick Notes](Quick%20Notes.md)
