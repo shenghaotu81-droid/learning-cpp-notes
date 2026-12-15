@@ -36,8 +36,11 @@ search_enabled: true
 open(os.path.join(ROOT, "_config.yml"), "w", encoding="utf-8").write(config)
 print("wrote _config.yml")
 
-add_front_matter(os.path.join(ROOT, "README.md"),
-                 [("layout", "default"), ("title", "Home"), ("nav_order", "1")])
+create_page(os.path.join(ROOT, "index.md"),
+            [("layout", "default"), ("title", "Home"), ("nav_order", "1")],
+            "# learning-cpp-notes\n\n"
+            "C++ learning notes (From HKUST(GZ) 26-27Fall UFUG2601 C++ Programming)\n\n"
+            "Lecture 笔记、OJ 习题集与 API 速查，见左侧目录。\n")
 
 create_page(os.path.join(UFUG, "index.md"),
             [("layout", "default"), ("title", LECTURE_PARENT),
