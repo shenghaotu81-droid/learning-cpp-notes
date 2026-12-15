@@ -832,7 +832,7 @@ struct A {
     bool operator<(const A& rhs) const { return val < rhs.val; }   // 只比 val
 };
 
-std::vector<A> vec{{1,'A'}, {2,'B'}, {1,'C'}, {3,'D'}, {2,'E'}};
+std::vector<A> vec { {1,'A'}, {2,'B'}, {1,'C'}, {3,'D'}, {2,'E'} };
 std::set<A>    s3(vec.begin(), vec.end());    // size 3：1-A 2-B 3-D
 std::multiset<A> s4(vec.begin(), vec.end());  // size 5：全部保留
 ```

@@ -67,7 +67,7 @@ r.second;                       // false：键已存在，插入失败，值未�
 ### 2.3 从区间构造
 
 ```cpp
-std::vector<std::pair<int, char>> vec{{1,'A'}, {2,'B'}, {1,'C'}, {3,'D'}, {2,'E'}};
+std::vector<std::pair<int, char>> vec { {1,'A'}, {2,'B'}, {1,'C'}, {3,'D'}, {2,'E'} };
 std::map<int, char>      m1(vec.begin(), vec.end());   // size 3：1-A 2-B 3-D
 std::multimap<int, char> m2(vec.begin(), vec.end());   // size 5：全保留
 ```
@@ -90,7 +90,7 @@ struct A {
     A(int v, char c) : val(v), ch(c) {}
     bool operator<(const A& rhs) const { return val < rhs.val; }
 };
-std::set<A> s{{1,'A'}, {2,'B'}, {3,'D'}};
+std::set<A> s { {1,'A'}, {2,'B'}, {3,'D'} };
 s.erase({1, '@'});    // 与 1-A 等价，删掉它，返回 1
 ```
 
@@ -103,7 +103,7 @@ s.erase({1, '@'});    // 与 1-A 等价，删掉它，返回 1
 ### 3.1 `[]`：不存在就插入
 
 ```cpp
-std::map<int, char> m{{1,'A'}, {2,'B'}, {3,'C'}, {4,'D'}};
+std::map<int, char> m { {1,'A'}, {2,'B'}, {3,'C'}, {4,'D'} };
 m[1];            // 'A'
 m[26];           // 默认值，并且 m.size() 从 4 变成 5
 m[26] = 'Z';     // 有则改、无则增

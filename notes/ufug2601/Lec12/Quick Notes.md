@@ -68,7 +68,7 @@ m.emplace(4, 'D');                 // 就地构造
 | `multimap` / `multiset` | `iterator` | 全部保留 |
 
 ```cpp
-std::vector<std::pair<int,char>> vec{{1,'A'},{2,'B'},{1,'C'},{3,'D'},{2,'E'}};
+std::vector<std::pair<int,char>> vec { {1,'A'},{2,'B'},{1,'C'},{3,'D'},{2,'E'} };
 std::map<int,char>      m1(vec.begin(), vec.end());   // size 3
 std::multimap<int,char> m2(vec.begin(), vec.end());   // size 5
 
@@ -84,7 +84,7 @@ m.erase(b, e);        // 返回 e
 ## 3. set / map 访问
 
 ```cpp
-std::map<int,char> m{{1,'A'},{2,'B'},{3,'C'},{4,'D'}};
+std::map<int,char> m { {1,'A'},{2,'B'},{3,'C'},{4,'D'} };
 m[1];          // 'A'
 m[26];         // 默认值，且 size 4 → 5（副作用！）
 m[26] = 'Z';   // 有则改、无则增
