@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec04
+
+[课件 PDF](../slides/Lec04-Vector.pdf)

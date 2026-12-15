@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec02
+
+[课件 PDF](../slides/Lec02-Basics.pdf)

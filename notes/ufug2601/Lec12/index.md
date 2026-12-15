@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec12
+
+[课件 PDF](../slides/Lec12-Container-Set-Map-Alg-Lambda.pdf)

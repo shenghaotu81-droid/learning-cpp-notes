@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec08
+
+[课件 PDF](../slides/Lec08-String-Stream.pdf)

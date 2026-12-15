@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec10
+
+[课件 PDF](../slides/Lec10-Inheritance-Polymorphism.pdf)

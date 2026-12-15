@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec06
+
+[课件 PDF](../slides/Lec06-Class-Part-1.pdf)

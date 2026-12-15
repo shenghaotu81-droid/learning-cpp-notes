@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec05
+
+[课件 PDF](../slides/Lec05-Pointer-Reference.pdf)

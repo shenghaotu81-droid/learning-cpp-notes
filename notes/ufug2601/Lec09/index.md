@@ -7,3 +7,5 @@ has_children: true
 ---
 
 # Lec09
+
+[课件 PDF](../slides/Lec09-Recursion.pdf)

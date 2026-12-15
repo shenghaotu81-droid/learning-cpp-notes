@@ -6,6 +6,8 @@ nav_order: 2
 
 # Lec 笔记索引
 
+[Short review 课件](slides/Short-review.pdf)
+
 | Lec | 主题 | 笔记 |
 | --- | --- | --- |
 | Lec01 | 导论与第一个 C++ 程序 | [Detailed](Lec01/Detailed-Notes.md) · [Quick](Lec01/Quick-Notes.md) |
