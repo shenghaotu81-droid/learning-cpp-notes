@@ -3,7 +3,7 @@ import os
 
 ROOT = os.getcwd()
 UFUG = os.path.join(ROOT, "notes", "ufug2601")
-OJ = os.path.join(UFUG, "OJ 习题集")
+OJ = os.path.join(UFUG, "OJ习题集")
 LECTURE_PARENT = "UFUG2601 Lecture 笔记"
 
 
@@ -46,9 +46,9 @@ create_page(os.path.join(UFUG, "index.md"),
             [("layout", "default"), ("title", LECTURE_PARENT),
              ("nav_order", "3"), ("has_children", "true")],
             f"# {LECTURE_PARENT}\n\nLec01 到 Lec12 的 Detailed Notes 与 Quick Notes，见左侧目录。\n")
-add_front_matter(os.path.join(UFUG, "Lec 笔记索引.md"),
+add_front_matter(os.path.join(UFUG, "Lec-笔记索引.md"),
                  [("layout", "default"), ("title", "Lec 笔记索引"), ("nav_order", "2")])
-add_front_matter(os.path.join(UFUG, "C++ API 速查（课程版）.md"),
+add_front_matter(os.path.join(UFUG, "C++-API-速查（课程版）.md"),
                  [("layout", "default"), ("title", "C++ API 速查（课程版）"), ("nav_order", "5")])
 
 for n in range(1, 13):
@@ -61,25 +61,25 @@ for n in range(1, 13):
                 [("layout", "default"), ("title", lec),
                  ("parent", LECTURE_PARENT), ("nav_order", str(n)),
                  ("has_children", "true")],
-                f"# {lec}\n\n- [Detailed Notes](Detailed%20Notes.md)\n- [Quick Notes](Quick%20Notes.md)\n")
-    for order, name in [(1, "Detailed Notes"), (2, "Quick Notes")]:
+                f"# {lec}\n")
+    for order, name in [(1, "Detailed-Notes"), (2, "Quick-Notes")]:
         p = os.path.join(lec_dir, f"{name}.md")
         if os.path.exists(p):
             add_front_matter(p, [("layout", "default"),
-                                 ("title", f"{lec} {name}"),
+                                 ("title", f"{lec} {name.replace(chr(45), chr(32))}"),
                                  ("parent", lec),
                                  ("grand_parent", LECTURE_PARENT),
                                  ("nav_order", str(order))])
 
 create_page(os.path.join(OJ, "index.md"),
-            [("layout", "default"), ("title", "OJ 习题集"),
+            [("layout", "default"), ("title", "OJ习题集"),
              ("nav_order", "4"), ("has_children", "true")],
             "# OJ 习题集\n\n知识点题与综合题，见左侧目录。\n")
 
 for group in ["知识点题", "综合题"]:
     add_front_matter(os.path.join(OJ, f"{group}.md"),
                      [("layout", "default"), ("title", group),
-                      ("parent", "OJ 习题集"), ("has_children", "true")])
+                      ("parent", "OJ习题集"), ("has_children", "true")])
     group_dir = os.path.join(OJ, group)
     for fn in sorted(os.listdir(group_dir)):
         if not fn.endswith(".md"):
@@ -87,7 +87,7 @@ for group in ["知识点题", "综合题"]:
         category = fn[:-3]
         add_front_matter(os.path.join(group_dir, fn),
                          [("layout", "default"), ("title", category),
-                          ("parent", group), ("grand_parent", "OJ 习题集"),
+                          ("parent", group), ("grand_parent", "OJ习题集"),
                           ("has_children", "true")])
         cat_dir = os.path.join(group_dir, category)
         if os.path.isdir(cat_dir):
