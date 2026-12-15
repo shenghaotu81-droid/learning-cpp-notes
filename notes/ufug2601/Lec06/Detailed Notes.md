@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec06 Detailed Notes
+parent: Lec06
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 ## UFUG2601 Lec06 — Class (Part 1)

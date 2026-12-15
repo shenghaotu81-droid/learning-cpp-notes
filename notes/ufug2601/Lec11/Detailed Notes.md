@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec11 Detailed Notes
+parent: Lec11
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 # UFUG2601 Lec11 — Container & Stack/Queue｜Detail Notes

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Minesweeper Map
+nav_exclude: true
+---
+
 # Minesweeper Map
 
 难度：中等

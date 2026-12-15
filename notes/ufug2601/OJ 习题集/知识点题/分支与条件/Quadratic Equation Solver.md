@@ -1,3 +1,9 @@
+---
+layout: default
+title: Quadratic Equation Solver
+nav_exclude: true
+---
+
 # Quadratic Equation Solver
 
 难度：简单

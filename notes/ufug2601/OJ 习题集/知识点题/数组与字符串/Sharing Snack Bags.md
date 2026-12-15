@@ -1,3 +1,9 @@
+---
+layout: default
+title: Sharing Snack Bags
+nav_exclude: true
+---
+
 # Sharing Snack Bags
 
 难度：中等

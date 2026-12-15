@@ -1,3 +1,9 @@
+---
+layout: default
+title: Simple Calculator
+nav_exclude: true
+---
+
 # Simple Calculator
 
 难度：简单

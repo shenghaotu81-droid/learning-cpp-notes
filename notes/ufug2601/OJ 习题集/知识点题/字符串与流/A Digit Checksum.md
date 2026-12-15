@@ -1,3 +1,9 @@
+---
+layout: default
+title: A Digit Checksum
+nav_exclude: true
+---
+
 # A Digit Checksum
 
 难度：简单

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Base-10 to Base-n
+nav_exclude: true
+---
+
 # Base-10 to Base-n
 
 难度：简单

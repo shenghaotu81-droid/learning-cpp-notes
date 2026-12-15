@@ -1,3 +1,9 @@
+---
+layout: default
+title: Triangle Type Identifier
+nav_exclude: true
+---
+
 # Triangle Type Identifier
 
 难度：简单

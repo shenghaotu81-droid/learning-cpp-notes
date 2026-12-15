@@ -1,3 +1,9 @@
+---
+layout: default
+title: Robot Energy Management
+nav_exclude: true
+---
+
 # Robot Energy Management
 
 难度：中等

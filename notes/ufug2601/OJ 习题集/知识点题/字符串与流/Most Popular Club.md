@@ -1,3 +1,9 @@
+---
+layout: default
+title: Most Popular Club
+nav_exclude: true
+---
+
 # Most Popular Club
 
 难度：简单

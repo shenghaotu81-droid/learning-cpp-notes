@@ -1,3 +1,9 @@
+---
+layout: default
+title: Modify Array Elements
+nav_exclude: true
+---
+
 # Modify Array Elements
 
 难度：简单

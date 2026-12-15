@@ -1,3 +1,9 @@
+---
+layout: default
+title: String Analyzer
+nav_exclude: true
+---
+
 # String Analyzer
 
 难度：中等

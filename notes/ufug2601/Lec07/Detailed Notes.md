@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec07 Detailed Notes
+parent: Lec07
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 ## UFUG2601 Lec07 — Class (Part 2)：移动语义与多文件工程

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Longest Palindrome
+nav_exclude: true
+---
+
 # Longest Palindrome
 
 难度：中等

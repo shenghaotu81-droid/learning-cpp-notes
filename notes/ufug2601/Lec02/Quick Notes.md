@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec02 Quick Notes
+parent: Lec02
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 2
+---
+
 # Quick Notes
 
 ## UFUG2601 Lec02 — C++ Basics

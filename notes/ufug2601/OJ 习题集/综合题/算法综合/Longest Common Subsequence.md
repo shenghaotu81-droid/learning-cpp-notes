@@ -1,3 +1,9 @@
+---
+layout: default
+title: Longest Common Subsequence
+nav_exclude: true
+---
+
 # Longest Common Subsequence
 
 难度：困难

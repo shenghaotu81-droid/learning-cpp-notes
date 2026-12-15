@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec08 Detailed Notes
+parent: Lec08
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 # UFUG2601 Lec08 — String & Stream｜Detail Notes

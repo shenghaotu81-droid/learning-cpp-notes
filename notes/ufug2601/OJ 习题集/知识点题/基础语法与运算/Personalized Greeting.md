@@ -1,3 +1,9 @@
+---
+layout: default
+title: Personalized Greeting
+nav_exclude: true
+---
+
 # Personalized Greeting
 
 难度：简单

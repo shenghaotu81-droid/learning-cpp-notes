@@ -1,3 +1,9 @@
+---
+layout: default
+title: Number Spiral
+nav_exclude: true
+---
+
 # Number Spiral
 
 难度：中等

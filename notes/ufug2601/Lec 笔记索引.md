@@ -1,3 +1,9 @@
+---
+layout: default
+title: Lec 笔记索引
+nav_order: 2
+---
+
 # Lec 笔记索引
 
 | Lec | 主题 | 笔记 |

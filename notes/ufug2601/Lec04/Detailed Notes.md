@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec04 Detailed Notes
+parent: Lec04
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 ## UFUG2601 Lec04 — Vector, Array, Pointer, Reference

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Delivery Fee Calculator
+nav_exclude: true
+---
+
 # Delivery Fee Calculator
 
 难度：简单

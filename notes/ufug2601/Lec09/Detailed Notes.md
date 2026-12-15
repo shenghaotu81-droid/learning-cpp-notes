@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec09 Detailed Notes
+parent: Lec09
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 # UFUG2601 Lec09 — Recursion｜Detail Notes

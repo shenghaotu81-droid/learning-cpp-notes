@@ -1,3 +1,9 @@
+---
+layout: default
+title: Balatro Scoring
+nav_exclude: true
+---
+
 # Balatro Scoring
 
 难度：困难

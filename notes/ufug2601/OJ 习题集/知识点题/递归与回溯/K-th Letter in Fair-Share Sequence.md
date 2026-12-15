@@ -1,3 +1,9 @@
+---
+layout: default
+title: K-th Letter in Fair-Share Sequence
+nav_exclude: true
+---
+
 # K-th Letter in Fair-Share Sequence
 
 难度：中等

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Odd-Even Number Checker
+nav_exclude: true
+---
+
 # Odd-Even Number Checker
 
 难度：简单

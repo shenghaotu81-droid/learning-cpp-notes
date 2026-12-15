@@ -1,3 +1,9 @@
+---
+layout: default
+title: Grade Calculator
+nav_exclude: true
+---
+
 # Grade Calculator
 
 难度：简单

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Is Leap Year
+nav_exclude: true
+---
+
 # Is Leap Year
 
 难度：简单

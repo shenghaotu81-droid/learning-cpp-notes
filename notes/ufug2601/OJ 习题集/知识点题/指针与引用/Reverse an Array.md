@@ -1,3 +1,9 @@
+---
+layout: default
+title: Reverse an Array
+nav_exclude: true
+---
+
 # Reverse an Array
 
 难度：简单

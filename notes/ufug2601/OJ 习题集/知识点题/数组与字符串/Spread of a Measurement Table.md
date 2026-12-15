@@ -1,3 +1,9 @@
+---
+layout: default
+title: Spread of a Measurement Table
+nav_exclude: true
+---
+
 # Spread of a Measurement Table
 
 难度：中等

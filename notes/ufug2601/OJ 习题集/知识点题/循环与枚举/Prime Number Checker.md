@@ -1,3 +1,9 @@
+---
+layout: default
+title: Prime Number Checker
+nav_exclude: true
+---
+
 # Prime Number Checker
 
 难度：简单

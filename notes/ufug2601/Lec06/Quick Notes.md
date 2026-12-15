@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec06 Quick Notes
+parent: Lec06
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 2
+---
+
 # Quick Notes
 
 ## UFUG2601 Lec06 — Class (Part 1)

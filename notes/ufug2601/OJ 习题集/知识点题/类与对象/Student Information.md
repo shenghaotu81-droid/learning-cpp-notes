@@ -1,3 +1,9 @@
+---
+layout: default
+title: Student Information
+nav_exclude: true
+---
+
 # Student Information
 
 难度：简单

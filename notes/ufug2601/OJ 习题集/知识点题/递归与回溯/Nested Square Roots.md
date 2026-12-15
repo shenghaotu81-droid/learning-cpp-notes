@@ -1,3 +1,9 @@
+---
+layout: default
+title: Nested Square Roots
+nav_exclude: true
+---
+
 # Nested Square Roots
 
 难度：简单

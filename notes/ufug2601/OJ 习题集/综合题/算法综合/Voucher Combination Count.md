@@ -1,3 +1,9 @@
+---
+layout: default
+title: Voucher Combination Count
+nav_exclude: true
+---
+
 # Voucher Combination Count
 
 难度：中等

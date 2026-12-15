@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec03 Detailed Notes
+parent: Lec03
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 ## UFUG2601 Lec03 — Control Flow & Function

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Festival Budget Choices
+nav_exclude: true
+---
+
 # Festival Budget Choices
 
 难度：中等

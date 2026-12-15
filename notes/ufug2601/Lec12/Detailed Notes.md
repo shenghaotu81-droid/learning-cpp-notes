@@ -1,3 +1,11 @@
+---
+layout: default
+title: Lec12 Detailed Notes
+parent: Lec12
+grand_parent: UFUG2601 Lecture 笔记
+nav_order: 1
+---
+
 # Detailed Notes
 
 # UFUG2601 Lec12 — Container: Set/Map, Algorithms & Lambda｜Detail Notes

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Log Query System
+nav_exclude: true
+---
+
 # Log Query System
 
 难度：中等

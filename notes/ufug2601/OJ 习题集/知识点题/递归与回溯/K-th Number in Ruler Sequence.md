@@ -1,3 +1,9 @@
+---
+layout: default
+title: K-th Number in Ruler Sequence
+nav_exclude: true
+---
+
 # K-th Number in Ruler Sequence
 
 难度：中等

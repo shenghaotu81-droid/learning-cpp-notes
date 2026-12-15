@@ -1,3 +1,9 @@
+---
+layout: default
+title: Falling Blocks
+nav_exclude: true
+---
+
 # Falling Blocks
 
 难度：中等

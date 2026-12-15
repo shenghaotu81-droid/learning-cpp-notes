@@ -1,3 +1,9 @@
+---
+layout: default
+title: String K-filter & Longest Unique Substring
+nav_exclude: true
+---
+
 # String K-filter & Longest Unique Substring
 
 难度：中等

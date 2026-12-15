@@ -1,3 +1,9 @@
+---
+layout: default
+title: A+B Problem
+nav_exclude: true
+---
+
 # A+B Problem
 
 难度：简单

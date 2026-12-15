@@ -1,3 +1,9 @@
+---
+layout: default
+title: pip install
+nav_exclude: true
+---
+
 # pip install
 
 难度：中等

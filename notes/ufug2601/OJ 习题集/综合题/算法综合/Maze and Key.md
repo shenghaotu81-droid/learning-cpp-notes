@@ -1,3 +1,9 @@
+---
+layout: default
+title: Maze and Key
+nav_exclude: true
+---
+
 # Maze and Key
 
 难度：中等

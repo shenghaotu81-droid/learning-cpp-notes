@@ -1,3 +1,9 @@
+---
+layout: default
+title: Shape Areas
+nav_exclude: true
+---
+
 # Shape Areas
 
 难度：简单

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Help Desk Queue
+nav_exclude: true
+---
+
 # Help Desk Queue
 
 难度：简单

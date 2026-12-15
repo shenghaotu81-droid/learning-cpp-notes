@@ -1,3 +1,9 @@
+---
+layout: default
+title: Scoreboard Undo
+nav_exclude: true
+---
+
 # Scoreboard Undo
 
 难度：中等

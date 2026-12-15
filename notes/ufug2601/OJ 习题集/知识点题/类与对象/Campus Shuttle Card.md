@@ -1,3 +1,9 @@
+---
+layout: default
+title: Campus Shuttle Card
+nav_exclude: true
+---
+
 # Campus Shuttle Card
 
 难度：困难

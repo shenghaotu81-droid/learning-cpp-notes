@@ -1,3 +1,9 @@
+---
+layout: default
+title: Array Sum and Maximum
+nav_exclude: true
+---
+
 # Array Sum and Maximum
 
 难度：简单

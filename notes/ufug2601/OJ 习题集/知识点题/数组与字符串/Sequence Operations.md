@@ -1,3 +1,9 @@
+---
+layout: default
+title: Sequence Operations
+nav_exclude: true
+---
+
 # Sequence Operations
 
 难度：中等

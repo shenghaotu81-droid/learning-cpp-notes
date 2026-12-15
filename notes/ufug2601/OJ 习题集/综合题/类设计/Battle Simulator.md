@@ -1,3 +1,9 @@
+---
+layout: default
+title: Battle Simulator
+nav_exclude: true
+---
+
 # Battle Simulator
 
 难度：困难

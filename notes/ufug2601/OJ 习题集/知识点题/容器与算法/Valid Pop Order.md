@@ -1,3 +1,9 @@
+---
+layout: default
+title: Valid Pop Order
+nav_exclude: true
+---
+
 # Valid Pop Order
 
 难度：中等

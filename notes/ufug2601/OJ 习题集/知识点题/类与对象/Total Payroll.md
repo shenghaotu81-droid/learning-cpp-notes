@@ -1,3 +1,9 @@
+---
+layout: default
+title: Total Payroll
+nav_exclude: true
+---
+
 # Total Payroll
 
 难度：简单

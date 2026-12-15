@@ -1,3 +1,9 @@
+---
+layout: default
+title: Balanced Brackets
+nav_exclude: true
+---
+
 # Balanced Brackets
 
 难度：中等

@@ -1,3 +1,9 @@
+---
+layout: default
+title: Make It a Palindrome
+nav_exclude: true
+---
+
 # Make It a Palindrome
 
 难度：中等

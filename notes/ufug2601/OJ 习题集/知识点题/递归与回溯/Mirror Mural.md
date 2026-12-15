@@ -1,3 +1,9 @@
+---
+layout: default
+title: Mirror Mural
+nav_exclude: true
+---
+
 # Mirror Mural
 
 难度：简单

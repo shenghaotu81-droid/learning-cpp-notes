@@ -1,3 +1,9 @@
+---
+layout: default
+title: Little Apple
+nav_exclude: true
+---
+
 # Little Apple
 
 难度：中等

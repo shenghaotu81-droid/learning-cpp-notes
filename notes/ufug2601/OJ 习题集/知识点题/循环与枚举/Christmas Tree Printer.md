@@ -1,3 +1,9 @@
+---
+layout: default
+title: Christmas Tree Printer
+nav_exclude: true
+---
+
 # Christmas Tree Printer
 
 难度：简单

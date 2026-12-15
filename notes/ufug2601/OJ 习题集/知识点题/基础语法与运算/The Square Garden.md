@@ -1,3 +1,9 @@
+---
+layout: default
+title: The Square Garden
+nav_exclude: true
+---
+
 # The Square Garden
 
 难度：简单

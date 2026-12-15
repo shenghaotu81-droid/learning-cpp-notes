@@ -1,3 +1,9 @@
+---
+layout: default
+title: Score Statistics
+nav_exclude: true
+---
+
 # Score Statistics
 
 难度：简单

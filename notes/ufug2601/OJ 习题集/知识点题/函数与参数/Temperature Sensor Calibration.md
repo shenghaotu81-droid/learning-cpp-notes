@@ -1,3 +1,9 @@
+---
+layout: default
+title: Temperature Sensor Calibration
+nav_exclude: true
+---
+
 # Temperature Sensor Calibration
 
 难度：简单

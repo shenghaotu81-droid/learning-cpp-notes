@@ -1,3 +1,9 @@
+---
+layout: default
+title: Month to Season
+nav_exclude: true
+---
+
 # Month to Season
 
 难度：简单
