@@ -3,6 +3,9 @@ description: C++ learning notes (From HKUST(GZ) 26-27Fall UFUG2601 C++ Programmi
 remote_theme: just-the-docs/just-the-docs
 plugins:
   - jekyll-remote-theme
+  - jekyll-sitemap
 search_enabled: true
 exclude:
   - scripts/
+url: "https://shenghaotu81-droid.github.io"
+baseurl: "/learning-cpp-notes"
